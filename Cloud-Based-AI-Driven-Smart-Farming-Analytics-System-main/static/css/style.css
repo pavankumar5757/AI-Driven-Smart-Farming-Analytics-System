@@ -1,0 +1,36 @@
+:root {
+  --bg-start: #e8f5e9;
+  --bg-end: #e3f2fd;
+  --text-color: #1b1f24;
+  --card-bg: #ffffff;
+}
+
+ body {
+  background: linear-gradient(180deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  color: var(--text-color);
+ }
+
+.container { max-width: 1100px; }
+
+ .bg-primary-gradient {
+   background: linear-gradient(90deg, #2e7d32, #1565c0);
+ }
+
+.card.metric {
+   border: none;
+  border-radius: 14px;
+  background: var(--card-bg);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+   transition: transform .2s ease, box-shadow .2s ease;
+ }
+.card.metric .card-title { font-weight: 700; }
+.card.metric:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0,0,0,0.12); }
+
+.btn { border-radius: 10px; }
+
+/* Dark mode */
+.dark body { background: radial-gradient(circle at 20% 20%, #0f172a, #111827); color: #e5e7eb; }
+.dark .card.metric { background: #0b1220; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
+.dark .navbar { background: linear-gradient(90deg, #0b5e20, #0d47a1) !important; }
+
+.spinner { display: none; }
